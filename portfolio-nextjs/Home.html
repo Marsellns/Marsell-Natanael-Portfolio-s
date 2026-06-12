@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Jian Hazel Sitorus - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#2a2a2a",
+                        "outline-variant": "#3c4a42",
+                        "tertiary-fixed": "#ffdad7",
+                        "tertiary": "#ffb3af",
+                        "primary-fixed-dim": "#4edea3",
+                        "on-primary": "#003824",
+                        "on-background": "#e5e2e1",
+                        "surface-tint": "#4edea3",
+                        "primary": "#4edea3",
+                        "outline": "#86948a",
+                        "primary-container": "#10b981",
+                        "surface": "#131313",
+                        "on-secondary-container": "#aeb9d0",
+                        "surface-container-highest": "#353534",
+                        "background": "#131313",
+                        "secondary-fixed": "#d8e3fb",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "on-primary-container": "#00422b",
+                        "on-surface": "#e5e2e1",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-variant": "#353534",
+                        "on-secondary-fixed-variant": "#3c475a",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary-fixed": "#410005",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#002113",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#201f1f",
+                        "on-tertiary": "#650911",
+                        "on-secondary-fixed": "#111c2d",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary-container": "#711419",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-container": "#fc7c78",
+                        "on-surface-variant": "#bbcabf",
+                        "on-primary-fixed-variant": "#005236",
+                        "secondary-fixed-dim": "#bcc7de",
+                        "inverse-primary": "#006c49",
+                        "primary-fixed": "#6ffbbe",
+                        "on-secondary": "#263143",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-fixed-variant": "#842225",
+                        "surface-dim": "#131313",
+                        "on-error": "#690005",
+                        "secondary": "#bcc7de",
+                        "secondary-container": "#3e495d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "unit": "4px",
+                        "container-max": "1200px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "code-sm": [
+                            "Geist"
+                        ],
+                        "label-md": [
+                            "Geist"
+                        ],
+                        "headline-lg": [
+                            "Geist"
+                        ],
+                        "body-md": [
+                            "Geist"
+                        ],
+                        "body-lg": [
+                            "Geist"
+                        ],
+                        "headline-md": [
+                            "Geist"
+                        ],
+                        "display-lg": [
+                            "Geist"
+                        ],
+                        "headline-lg-mobile": [
+                            "Geist"
+                        ],
+                        "body-sm": [
+                            "Inter"
+                        ],
+                        "label-caps": [
+                            "Geist"
+                        ],
+                        "code-label": [
+                            "JetBrains Mono"
+                        ],
+                        "headline-xl": [
+                            "Geist"
+                        ]
+                    },
+                    "fontSize": {
+                        "code-sm": [
+                            "13px",
+                            {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "label-md": [
+                            "14px",
+                            {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "500"
+                            }
+                        ],
+                        "headline-lg": [
+                            "32px",
+                            {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "body-md": [
+                            "16px",
+                            {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "body-lg": [
+                            "18px",
+                            {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "headline-md": [
+                            "24px",
+                            {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "display-lg": [
+                            "48px",
+                            {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.04em",
+                                "fontWeight": "700"
+                            }
+                        ],
+                        "headline-lg-mobile": [
+                            "28px",
+                            {
+                                "lineHeight": "1.2",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "body-sm": [
+                            "14px",
+                            {
+                                "lineHeight": "1.5",
+                                "letterSpacing": "0em",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "label-caps": [
+                            "11px",
+                            {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "700"
+                            }
+                        ],
+                        "code-label": [
+                            "13px",
+                            {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "500"
+                            }
+                        ],
+                        "headline-xl": [
+                            "48px",
+                            {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.04em",
+                                "fontWeight": "700"
+                            }
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=Inter:wght@400;500;600&amp;display=swap"
+        rel="stylesheet" />
+    <style data-purpose="custom-fonts">
+        body {
+            overflow: hidden;
+            /* Prevent scrolling for this fixed layout */
+        }
+
+        /* Subtle background noise/texture */
+        .bg-noise {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            opacity: 0.03;
+            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)"/%3E%3C/svg%3E');
+            pointer-events: none;
+        }
+
+        /* Vertical text styling */
+        .vertical-text-left {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+
+        .vertical-text-right {
+            writing-mode: vertical-rl;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background text-on-background font-body-md relative min-h-screen flex flex-col justify-between p-6 antialiased selection:bg-primary selection:text-on-primary">
+    <!-- Decorative background noise -->
+    <div class="bg-noise"></div>
+    <!-- BEGIN: MainHeader -->
+    <header class="relative z-10 w-full flex justify-between items-center px-4 md:px-12 pt-6">
+        <!-- Logo area -->
+        <div class="text-xl tracking-widest font-headline-xl font-semibold">MNS <span class="text-primary ml-1">•</span>
+        </div>
+        <!-- Navigation -->
+        <nav
+            class="hidden md:flex space-x-12 text-xs uppercase tracking-[0.2em] text-on-surface-variant font-medium font-label-caps">
+            <a class="hover:text-primary transition-colors relative after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-[1px] after:bg-primary text-primary"
+                href="#">
+                <span class="text-tertiary-container mr-2">00</span>HOME
+            </a>
+            <a class="hover:text-on-surface transition-colors" href="#">
+                <span class="text-tertiary-container mr-2">01</span>ABOUT
+            </a>
+            <a class="hover:text-on-surface transition-colors" href="#">
+                <span class="text-tertiary-container mr-2">02</span>SKILLS
+            </a>
+            <a class="hover:text-on-surface transition-colors" href="#">
+                <span class="text-tertiary-container mr-2">03</span>WORK
+            </a>
+            <a class="hover:text-on-surface transition-colors" href="#">
+                <span class="text-tertiary-container mr-2">04</span>CONTACT
+            </a>
+        </nav>
+        <!-- Status indicator -->
+        <div class="flex items-center text-xs tracking-[0.15em] text-primary font-label-caps">
+            <span class="w-2 h-2 rounded-full bg-primary mr-3 animate-pulse"></span>
+            AVAILABLE
+        </div>
+    </header>
+    <!-- END: MainHeader -->
+    <!-- BEGIN: MainContent -->
+    <main class="relative z-10 flex-grow flex items-center justify-center">
+        <!-- Left vertical metadata -->
+        <div class="absolute left-6 md:left-12 top-1/2 -translate-y-1/2 hidden md:block">
+            <p class="vertical-text-left text-xs tracking-[0.3em] text-on-surface-variant uppercase font-label-caps">
+                Portfolio — 2024
+            </p>
+        </div>
+        <!-- Central Hero Section -->
+        <div class="text-center relative">
+            <!-- "EST 2023" accent -->
+            <div
+                class="absolute -top-12 left-1/2 -translate-x-1/2 flex items-center gap-4 text-[10px] tracking-[0.3em] text-on-surface-variant uppercase font-label-caps">
+                <span class="w-8 h-[1px] bg-primary/40"></span>
+                EST 2023
+                <span class="w-8 h-[1px] bg-primary/40"></span>
+            </div>
+            <!-- Main Name -->
+            <h1 class="font-headline-xl leading-[0.9]">
+                <div class="text-6xl md:text-[10rem] lg:text-[12rem] tracking-tight">Marsell <span
+                        class="text-primary">Natanael</span></div>
+                <div class="text-5xl md:text-[9rem] lg:text-[11rem] italic text-secondary mt-2 md:mt-4 pr-12 md:pr-32">
+                    Simanjorang</div>
+            </h1>
+        </div>
+        <!-- Right vertical metadata -->
+        <div class="absolute right-6 md:right-12 top-1/2 -translate-y-1/2 hidden md:block">
+            <p class="vertical-text-right text-xs tracking-[0.3em] text-on-surface-variant uppercase font-label-caps">
+                Bandung — Indonesia
+            </p>
+        </div>
+    </main>
+    <!-- END: MainContent -->
+    <!-- BEGIN: Footer -->
+    <footer class="relative z-10 w-full pb-8 pt-12 flex justify-center text-center">
+        <div class="flex flex-col items-center">
+            <!-- Primary subtitle -->
+            <div
+                class="flex items-center gap-4 text-xs md:text-sm tracking-[0.3em] text-on-surface-variant mb-4 uppercase font-label-caps">
+                <span class="w-12 h-[1px] bg-surface-variant"></span>DevSecOps/DevOps Enthusiast <span
+                    class="text-primary animate-pulse">|</span><span class="w-12 h-[1px] bg-surface-variant"></span>
+            </div>
+            <!-- Secondary subtitle -->
+            <p class="text-[10px] md:text-xs tracking-[0.4em] text-tertiary-container uppercase font-label-caps">
+                Computer Engineering — Telkom University</p>
+        </div>
+    </footer>
+    <!-- END: Footer -->
+</body>
+
+</html>

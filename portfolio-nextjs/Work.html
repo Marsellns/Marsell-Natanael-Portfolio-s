@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Work - Marsell Natanael</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#2a2a2a",
+                        "outline-variant": "#3c4a42",
+                        "tertiary-fixed": "#ffdad7",
+                        "tertiary": "#ffb3af",
+                        "primary-fixed-dim": "#4edea3",
+                        "on-primary": "#003824",
+                        "on-background": "#e5e2e1",
+                        "surface-tint": "#4edea3",
+                        "primary": "#4edea3",
+                        "outline": "#86948a",
+                        "primary-container": "#10b981",
+                        "surface": "#131313",
+                        "on-secondary-container": "#aeb9d0",
+                        "surface-container-highest": "#353534",
+                        "background": "#131313",
+                        "secondary-fixed": "#d8e3fb",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "on-primary-container": "#00422b",
+                        "on-surface": "#e5e2e1",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-variant": "#353534",
+                        "on-secondary-fixed-variant": "#3c475a",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary-fixed": "#410005",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#002113",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#201f1f",
+                        "on-tertiary": "#650911",
+                        "on-secondary-fixed": "#111c2d",
+                        "inverse-on-surface": "#313030",
+                        "on-tertiary-container": "#711419",
+                        "surface-container-low": "#1c1b1b",
+                        "tertiary-container": "#fc7c78",
+                        "on-surface-variant": "#bbcabf",
+                        "on-primary-fixed-variant": "#005236",
+                        "secondary-fixed-dim": "#bcc7de",
+                        "inverse-primary": "#006c49",
+                        "primary-fixed": "#6ffbbe",
+                        "on-secondary": "#263143",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-tertiary-fixed-variant": "#842225",
+                        "surface-dim": "#131313",
+                        "on-error": "#690005",
+                        "secondary": "#bcc7de",
+                        "secondary-container": "#3e495d"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-md": [
+                            "Geist"
+                        ],
+                        "body-lg": [
+                            "Geist"
+                        ],
+                        "headline-lg-mobile": [
+                            "Geist"
+                        ],
+                        "body-md": [
+                            "Geist"
+                        ],
+                        "headline-md": [
+                            "Geist"
+                        ],
+                        "display-lg": [
+                            "Geist"
+                        ],
+                        "headline-lg": [
+                            "Geist"
+                        ],
+                        "code-sm": [
+                            "Geist"
+                        ]
+                    },
+                    "fontSize": {
+                        "label-md": [
+                            "14px",
+                            {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "500"
+                            }
+                        ],
+                        "body-lg": [
+                            "18px",
+                            {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "headline-lg-mobile": [
+                            "28px",
+                            {
+                                "lineHeight": "1.2",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "body-md": [
+                            "16px",
+                            {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "headline-md": [
+                            "24px",
+                            {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "display-lg": [
+                            "48px",
+                            {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.04em",
+                                "fontWeight": "700"
+                            }
+                        ],
+                        "headline-lg": [
+                            "32px",
+                            {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "code-sm": [
+                            "13px",
+                            {
+                                "lineHeight": "1.5",
+                                "fontWeight": "400"
+                            }
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            font-family: theme('fontFamily.body-md');
+        }
+
+        .kinetic-bg {
+            background-image:
+                radial-gradient(circle at 15% 50%, rgba(16, 185, 129, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(16, 185, 129, 0.02) 0%, transparent 50%);
+            background-attachment: fixed;
+        }
+
+        .ink-trap {
+            letter-spacing: -0.05em;
+        }
+
+        .glass-card {
+            background: rgba(28, 27, 27, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid theme('colors.outline-variant');
+            border-radius: theme('borderRadius.xl');
+        }
+
+        .glass-card:hover {
+            border-color: theme('colors.primary-container');
+            background: rgba(28, 27, 27, 0.6);
+        }
+
+        .project-image-container::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, theme('colors.background') 0%, transparent 100%);
+            opacity: 0.8;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body
+    class="kinetic-bg min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container bg-surface">
+    <!-- TopNavBar -->
+    <nav
+        class="dark:bg-background border-b border-outline-variant/30 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-container-max mx-auto docked full-width top-0 z-50 sticky bg-surface-container-lowest">
+        <a class="font-headline-lg text-headline-lg-mobile md:text-headline-lg font-bold text-on-surface dark:text-on-surface tracking-tighter"
+            href="#">MN</a>
+        <div class="hidden md:flex items-center gap-8 font-label-md text-label-md uppercase tracking-wider">
+            <a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Home</a>
+            <a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">About</a>
+            <a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Skills</a>
+            <a class="text-primary border-b-2 border-primary pb-1" href="#">Work</a>
+            <a class="text-on-surface-variant hover:text-on-surface transition-colors" href="#">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <button
+                class="bg-primary-container text-on-primary-container font-label-md text-label-md px-6 py-3 rounded uppercase tracking-wider font-bold hover:bg-primary transition-colors">Hire
+                Me</button>
+            <button
+                class="text-primary dark:text-primary p-2 hover:bg-surface-container-high transition-all duration-200 rounded">
+                <span class="material-symbols-outlined" data-icon="terminal">terminal</span>
+            </button>
+        </div>
+    </nav>
+    <!-- Sidebars -->
+    <div
+        class="fixed left-6 top-1/2 -translate-y-1/2 -rotate-90 hidden xl:block origin-left text-on-surface-variant font-label-md text-label-md uppercase tracking-widest opacity-50">
+        PORTFOLIO — 2024
+    </div>
+    <div
+        class="fixed right-6 top-1/2 -translate-y-1/2 rotate-90 hidden xl:block origin-right text-on-surface-variant font-label-md text-label-md uppercase tracking-widest opacity-50">
+        BANDUNG — INDONESIA
+    </div>
+    <!-- Main Content -->
+    <main
+        class="flex-grow w-full px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto relative z-10">
+        <!-- Header Section -->
+        <header class="mb-20 pt-10">
+            <div class="flex items-center gap-4 mb-6">
+                <span class="font-code-sm text-code-sm text-primary-container">03</span>
+                <div class="h-px w-12 bg-outline-variant"></div>
+                <span class="font-label-md text-label-md text-on-surface-variant tracking-[0.2em] uppercase">Selected
+                    Work</span>
+            </div>
+            <h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface ink-trap">
+                Projects <span class="italic text-surface-variant font-light">&amp;</span> Experiments
+            </h1>
+            <div class="mt-8 flex justify-between items-end border-b border-outline-variant/30 pb-4">
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    A collection of high-performance technical solutions, architectural designs, and automated
+                    infrastructure deployments.
+                </p>
+                <span class="font-code-sm text-code-sm text-on-surface-variant hidden md:block">SHOWING 04 / 04</span>
+            </div>
+        </header>
+        <!-- Project Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-gutter">
+            <!-- Project Card 1 -->
+            <article class="glass-card overflow-hidden group transition-all duration-300">
+                <div class="relative h-64 md:h-80 project-image-container overflow-hidden">
+                    <img alt="Code editor screen"
+                        class="w-full h-full object-cover grayscale opacity-70 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-700"
+                        data-alt="A dark, modern code editor screen filled with colorful syntax-highlighted code. The setting is a technical, developer-focused workspace with a minimal, dark-mode aesthetic. A subtle green glow emanates from the text, fitting the kinetic monochrome style. The overall mood is intense, focused, and highly technical."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBowlvAY0B2nCibFjKpC3PbW47wZNVApNMfQja5N0ejgbZF5n8KWw5jvbKdZCLqjDtjcJtH8Ed9c-cgWJE6urb8KFiQJ4PF50fO_tz5pAyTRrMQ9lcR1qbvsBm5YzoAJgg3Iy0oa93pSh05KPJmjH2IUyw_dbM-tiDJZR_Z40qlOOTCX4XVeCaOdcdYAEX_yJ1y7MDnyUXVvI5V0vGeW1GmPbABDKfDm8Mr1_Dwh1uRpT3ufV5K4E20fcJ4Wy-CWUWLEQue1ByF-3SJ" />
+                    <div class="absolute top-4 left-4 flex gap-2">
+                        <span
+                            class="bg-surface/80 text-primary-container font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">Kubernetes</span>
+                        <span
+                            class="bg-surface/80 text-on-surface font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">Go</span>
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 relative z-10 -mt-20">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                        <span
+                            class="font-label-md text-label-md uppercase text-on-surface-variant">Infrastructure</span>
+                    </div>
+                    <h2
+                        class="font-headline-lg text-2xl md:text-3xl text-on-surface mb-3 group-hover:text-primary-container transition-colors">
+                        Distributed Log Aggregator</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        A high-throughput, low-latency logging pipeline designed for microservices architecture. Built
+                        to handle millions of events per second with minimal overhead.
+                    </p>
+                    <a class="inline-flex items-center gap-2 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors"
+                        href="#">
+                        View Details <span class="material-symbols-outlined text-sm"
+                            data-icon="arrow_forward">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            <!-- Project Card 2 -->
+            <article class="glass-card overflow-hidden group transition-all duration-300 md:mt-12">
+                <div class="relative h-64 md:h-80 project-image-container overflow-hidden">
+                    <img alt="Server rack"
+                        class="w-full h-full object-cover grayscale opacity-70 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-700"
+                        data-alt="A close-up shot of an enterprise server rack in a dark data center. The servers are illuminated by blinking emerald green and cool blue LED status lights. The composition emphasizes technical precision and structural clarity within a deep, monochromatic environment. The aesthetic is industrial, modern, and highly available."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDooANFXVQkQCFvhXgdw77DlFzRMIv9bFW0X1xNZQHZb_gieQNCMntlyTkg1Vo04ijtjdxawUvtroFmVnH5kHVGiaG32kYpi_2Mdb7ImKm2twaF8wJeCCneRUicCfdeSIjouuD0tNVSvls_1dUZQtW4GVav150JJKhttT3LBVnJMfi_j19Ha8GONz_YxXHFZrz9T155S-6WnZHHceMyyOmoyJUPlXAJSP6F2Pbc1QsTdpyOjQQ6Be2NktNs97WzPe96zBlwOKq-JQfn" />
+                    <div class="absolute top-4 left-4 flex gap-2">
+                        <span
+                            class="bg-surface/80 text-primary-container font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">Terraform</span>
+                        <span
+                            class="bg-surface/80 text-on-surface font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">AWS</span>
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 relative z-10 -mt-20">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                        <span class="font-label-md text-label-md uppercase text-on-surface-variant">DevSecOps</span>
+                    </div>
+                    <h2
+                        class="font-headline-lg text-2xl md:text-3xl text-on-surface mb-3 group-hover:text-primary-container transition-colors">
+                        Automated Zero-Trust Network</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Infrastructure as Code implementation for a compliant, zero-trust cloud environment. Features
+                        automated key rotation and continuous compliance auditing.
+                    </p>
+                    <a class="inline-flex items-center gap-2 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors"
+                        href="#">
+                        View Details <span class="material-symbols-outlined text-sm"
+                            data-icon="arrow_forward">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            <!-- Project Card 3 -->
+            <article class="glass-card overflow-hidden group transition-all duration-300">
+                <div class="relative h-64 md:h-80 project-image-container overflow-hidden">
+                    <img alt="Data visualization dashboard"
+                        class="w-full h-full object-cover grayscale opacity-70 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-700"
+                        data-alt="A sleek, futuristic data visualization dashboard displayed on a monitor. Complex charts and graphs are rendered in sharp white lines and vibrant emerald green accents against a pitch-black background. The scene suggests deep data analysis and real-time monitoring within a sophisticated, minimalist interface."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqWg-iz76-GC-BaddYF_Z4twKqHTt88jILg7ptZrBmiyWK8IxpiGzdXOowybMiTlDgxZDec6pduztEDl5lTaWdL1lzxBkB-MnLsREAxPc8t9o2LQmWA2arLNMz3gVCH4ueU1NxFJn-pqNWfNHRB_807yT0GlSIKw8xs1tXWv0RQPXIrR7gjTJoJLnN9xHiyJAZLPkjA6QNPTXY5jHTdbSDokMNnKRw-wb6SRTPgra-HggOX-MHUrVACi_ShXQpKiuOVCV8nSHxT8yj" />
+                    <div class="absolute top-4 left-4 flex gap-2">
+                        <span
+                            class="bg-surface/80 text-primary-container font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">React</span>
+                        <span
+                            class="bg-surface/80 text-on-surface font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">GraphQL</span>
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 relative z-10 -mt-20">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-primary-container opacity-50"></span>
+                        <span class="font-label-md text-label-md uppercase text-on-surface-variant">Frontend</span>
+                    </div>
+                    <h2
+                        class="font-headline-lg text-2xl md:text-3xl text-on-surface mb-3 group-hover:text-primary-container transition-colors">
+                        Real-time Telemetry UI</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        A dark-mode optimized dashboard for visualizing complex, high-frequency telemetry data streams
+                        with sub-second latency and smooth WebGL rendering.
+                    </p>
+                    <a class="inline-flex items-center gap-2 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors"
+                        href="#">
+                        View Details <span class="material-symbols-outlined text-sm"
+                            data-icon="arrow_forward">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+            <!-- Project Card 4 -->
+            <article class="glass-card overflow-hidden group transition-all duration-300 md:mt-12">
+                <div class="relative h-64 md:h-80 project-image-container overflow-hidden">
+                    <img alt="Abstract code art"
+                        class="w-full h-full object-cover grayscale opacity-70 group-hover:scale-105 group-hover:grayscale-0 transition-all duration-700"
+                        data-alt="An abstract, generative art piece created from code structures. Minimalist geometric patterns intersect in a dynamic, asymmetrical layout. The color palette is strictly deep blacks, charcoal greys, and stark whites, punctuated by sharp lines of emerald green. The aesthetic is highly intellectual and technical."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1JU69vMjq7vd-qbDi1UXlgwk06pbqrKkxSn4lWzOlts8ybqC6HQLopH3qgGeJHOV-o_nhkLBY307DzLjBBH3SMZQvhHSLFXEmw-fgaoRL0s6rgmhQkRLcs9kK3zBaMvwMqOB6c4EyVpchrknfUwKZ0rmnoVA8XZujm8LjCb2aOdkKCnR5zNmRIpxtWsFu6ubef0F3BUWyIr-r7_o6auZ4U_YS4RsQvsm6fUI24Kmk0GuJePc1fHX_nxlWvrT3Aqi52UOfUnpPqMJX" />
+                    <div class="absolute top-4 left-4 flex gap-2">
+                        <span
+                            class="bg-surface/80 text-primary-container font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">Python</span>
+                        <span
+                            class="bg-surface/80 text-on-surface font-code-sm text-code-sm px-2 py-1 rounded backdrop-blur text-xs">PyTorch</span>
+                    </div>
+                </div>
+                <div class="p-6 md:p-8 relative z-10 -mt-20">
+                    <div class="flex items-center gap-3 mb-2">
+                        <span class="w-2 h-2 rounded-full bg-primary-container opacity-50"></span>
+                        <span class="font-label-md text-label-md uppercase text-on-surface-variant">Machine
+                            Learning</span>
+                    </div>
+                    <h2
+                        class="font-headline-lg text-2xl md:text-3xl text-on-surface mb-3 group-hover:text-primary-container transition-colors">
+                        Predictive Scaling Engine</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        An experimental ML model that forecasts infrastructure load spikes based on historical patterns,
+                        proactively scaling resources before performance degrades.
+                    </p>
+                    <a class="inline-flex items-center gap-2 font-code-sm text-code-sm text-on-surface hover:text-primary-container transition-colors"
+                        href="#">
+                        View Details <span class="material-symbols-outlined text-sm"
+                            data-icon="arrow_forward">arrow_forward</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+        <div class="mt-20 flex justify-center">
+            <button
+                class="border border-outline-variant text-primary-container hover:bg-surface-container-high font-label-md text-label-md px-8 py-4 rounded tracking-widest transition-all duration-300">LOAD
+                MORE EXPERIMENTS</button>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-12 max-w-container-max mx-auto gap-4 mt-auto full-width bottom-0 relative z-10">
+        <div class="font-label-md text-label-md text-on-surface opacity-80 hover:opacity-100 uppercase">
+            MN
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">
+            © 2024 Marsell Natanael. Engineered for high-availability.
+        </p>
+        <div class="flex gap-6 font-body-md text-body-md">
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">GitHub</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Twitter</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Source</a>
+        </div>
+    </footer>
+</body>
+
+</html>
